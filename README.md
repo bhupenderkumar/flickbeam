@@ -1,11 +1,13 @@
 # Flickbeam
 
-Play local videos from your Mac on Chromecast / Google TV, or open them on an iPhone or iPad in Safari. Free, no account, no tracking.
+Play local videos from your Mac on Chromecast / Google TV, Apple TV and AirPlay TVs, or open them on an iPhone or iPad in Safari. Free, no account, no tracking.
 
-Download the latest `.dmg` from [Releases](../../releases).
+## Download
 
-**First launch (unsigned build):** drag Flickbeam to Applications, then right-click the app, choose **Open**, and click **Open** again. Only needed once.
+Get the latest `.dmg` from [Releases](../../releases), open it, and drag Flickbeam to Applications.
 
-Apple TV and Roku support is experimental (enable in the app sidebar).
+The app is signed with a Developer ID and notarized by Apple, so it opens normally on macOS 12 or later (Apple silicon).
 
-Bundles an unmodified LGPL-2.1 build of FFmpeg 7.1.1 (source: https://ffmpeg.org/releases/ffmpeg-7.1.1.tar.xz). Chromecast and Google TV are trademarks of Google LLC; Flickbeam is not affiliated with Google.
+Roku support is experimental (enable it in the app sidebar).
+
+Bundles an unmodified LGPL-2.1 build of FFmpeg 7.1.1 (source: https://ffmpeg.org/releases/ffmpeg-7.1.1.tar.xz). Chromecast and Google TV are trademarks of Google LLC. Apple TV and AirPlay are trademarks of Apple Inc. Flickbeam is not affiliated with Google or Apple.
